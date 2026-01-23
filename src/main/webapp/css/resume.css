@@ -126,6 +126,7 @@ form.pdf-hide {
 
 /* 2. Style the button to look like the blue one */
 .pdf-btn {
+	margin-left:480px;
     background-color: #3b5998; /* Professional Blue */
     color: white;
     border: none;
