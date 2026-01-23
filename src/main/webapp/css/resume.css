@@ -1,0 +1,158 @@
+/* =========================================================
+   BASE RESET & TYPOGRAPHY
+   ========================================================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================================
+   RESUME CONTAINER
+   - Desktop-first
+   - PDF-safe width
+   ========================================================= */
+.resume {
+    width: 800px;
+    margin: 20px auto;
+    padding: 28px;
+    box-sizing: border-box;
+
+    background: #ffffff;                 /* page surface */
+    border: 1px solid #e0e0e0;            /* subtle page edge */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05); /* soft separation */
+}
+
+/* =========================================================
+   HEADER
+   - Compact but professional
+   ========================================================= */
+.header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.name {
+    font-size: 26px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.contact {
+    font-size: 15px;
+    color: #555;
+    margin-top: 4px;
+}
+
+/* =========================================================
+   SECTIONS (CONTENT-DRIVEN, NO RESERVED SPACE)
+   ========================================================= */
+.section {
+    margin-bottom: 14px;   /* compact default spacing */
+}
+
+.section-title {
+    font-size: 14px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #000;
+    padding-bottom: 3px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+/* =========================================================
+   SECTION CONTENT
+   - Preserves user input formatting
+   - Point-wise / paragraph-friendly
+   ========================================================= */
+.section-content {
+    font-size: 13px;
+    line-height: 1.45;
+
+    /* ⭐ KEY FEATURE:
+       Preserves line breaks entered by user
+       Ideal for textarea input (points, paragraphs)
+    */
+    white-space: pre-line;
+}
+
+/* Paragraph spacing inside content */
+.section-content p {
+    margin: 4px 0;
+}
+
+/* Add extra spacing ONLY when content is long */
+.section-content p + p {
+    margin-top: 8px;
+}
+
+/* Defensive: hide empty content blocks */
+.section-content:empty {
+    display: none;
+}
+
+/* Remove extra space at the very end */
+.section:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   LINKS SECTION (TEXT-ONLY, PDF-SAFE)
+   ========================================================= */
+ .section-content strong {
+    font-weight: bold;
+}
+.links-content {
+    font-size: 12px;
+    line-height: 1.4;      /* slightly relaxed */
+    padding-left: 8px;
+    ;
+}
+
+.links-content p {
+    margin: 5px 0; 
+    font-style:italic;        /* 👈 key change */
+}
+/* ================= PDF DOWNLOAD BUTTON ================= */
+
+.pdf-btn
+{
+	margin-left:48%;
+	font-size:15px;
+  font-family:Arial;
+  width:139px;
+  height:41px;
+  border-width:1px;
+  color:#fff;
+  border-color:#1f2f47;
+  border-top-left-radius:17px;
+  border-top-right-radius:17px;
+  border-bottom-left-radius:17px;
+  border-bottom-right-radius:17px;
+  box-shadow:inset -18px 11px 27px -9px #23395e;
+  text-shadow:inset 0px 1px 2px #263666;
+  background:linear-gradient(#2e466e, #415989);
+}
+
+
+/* =========================================================
+   BASIC MOBILE SUPPORT
+   - No layout break
+   - No impact on PDF
+   ========================================================= */
+@media (max-width: 850px) {
+    .resume {
+        width: 100%;
+        padding: 20px;
+    }
+}
+@media print {
+    .pdf-hide {
+        display: none !important;
+    }
+}
+  
+    
+
