@@ -1,5 +1,5 @@
 # Use Tomcat 10 (since you use Jakarta EE)
-FROM tomcat:10.1-jdk17-temurin
+FROM tomcat:10.1-jdk21-temurin
 
 # Clear existing default apps
 RUN rm -rf /usr/local/tomcat/webapps/*
