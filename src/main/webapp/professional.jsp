@@ -83,10 +83,13 @@
 	
 </div>
 <c:if test="${not isPdf}">
-    <form action="${pageContext.request.contextPath}/pdf" method="post" class="pdf-hide">
-        <button type="submit" class="pdf-btn">Save as PDF</button>
-    </form>
+    <div class="pdf-btn-wrapper">
+        <form action="${pageContext.request.contextPath}/pdf" method="post">
+            <button type="submit" class="pdf-btn">Save as PDF</button>
+        </form>
+    </div>
 </c:if>
+
 
 </body>
 </html>

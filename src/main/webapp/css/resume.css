@@ -116,10 +116,13 @@ body {
     font-style:italic;        /* 👈 key change */
 }
 /* ================= PDF DOWNLOAD BUTTON ================= */
+.pdf-btn-wrapper {
+    text-align: center;
+    margin: 40px 0;
+}
 
 .pdf-btn
 {
-	margin-left:48%;
 	font-size:15px;
   font-family:Arial;
   width:139px;
