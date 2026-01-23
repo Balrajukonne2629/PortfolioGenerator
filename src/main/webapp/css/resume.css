@@ -115,30 +115,32 @@ body {
     margin: 5px 0; 
     font-style:italic;        /* 👈 key change */
 }
-/* ================= PDF DOWNLOAD BUTTON ================= */
-.pdf-btn-wrapper {
+/* ================= PDF BUTTON STYLING ================= */
+
+/* 1. Center the form container */
+form.pdf-hide {
     text-align: center;
-    margin: 40px 0;
+    margin-top: 20px;
+    width: 100%;
 }
 
-.pdf-btn
-{
-	font-size:15px;
-  font-family:Arial;
-  width:139px;
-  height:41px;
-  border-width:1px;
-  color:#fff;
-  border-color:#1f2f47;
-  border-top-left-radius:17px;
-  border-top-right-radius:17px;
-  border-bottom-left-radius:17px;
-  border-bottom-right-radius:17px;
-  box-shadow:inset -18px 11px 27px -9px #23395e;
-  text-shadow:inset 0px 1px 2px #263666;
-  background:linear-gradient(#2e466e, #415989);
+/* 2. Style the button to look like the blue one */
+.pdf-btn {
+    background-color: #3b5998; /* Professional Blue */
+    color: white;
+    border: none;
+    padding: 10px 24px;       /* Make it bigger */
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;       /* Rounded corners */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background 0.3s ease;
 }
 
+.pdf-btn:hover {
+    background-color: #2d4373; /* Darker blue on hover */
+}
 
 /* =========================================================
    BASIC MOBILE SUPPORT
